@@ -2,7 +2,7 @@
 
 Desenhe um animal e veja uma rede neural densa classificá-lo no navegador: gato, cachorro, coelho, peixe, pássaro ou borboleta.
 
-**Para usar:** baixe `index.html` e abra no navegador. Não precisa de internet nem de instalação.
+**Para usar:** abra https://jcaminha.github.io/demo-rede-neural/ ou baixe `index.html` e abra no navegador, sem internet nem instalação.
 
 ## O que a página mostra
 
@@ -29,6 +29,8 @@ python3 build.py       # gera ../index.html
 
 Para mudar só a página, edite `treino/page.html` ou `treino/core.js` e rode `python3 build.py`.
 
-## Créditos
+## Licença e créditos
+
+O código está sob a [licença MIT](LICENSE).
 
 Dados de treino e exemplos: [Quick, Draw! Dataset](https://github.com/googlecreativelab/quickdraw-dataset), Google, licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br), adaptados.
